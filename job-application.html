@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Microsoft Security – Job Application</title>
+   <style>
+
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-color: #e9a1a1;
+      color: #000000;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;       /* centers children horizontally */
+      flex-direction: column;
+      min-height: 100vh;
+      background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Kd9Ca2PCbPgwVIhav4rTK_FjskMgYXRlLQ&s);
+      color:black
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      padding: 20px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;       /* center child content */
+      border:3px solid #000;;
+      border-radius:8px;
+      margin-top:20px;
+      background-color: #eee;
+    }
+
+    nav {
+      margin-bottom: 10px;
+    }
+
+    nav button {
+      margin: 0 6px;
+      background: #eee;
+      border: 1px solid #ccc;
+      padding: 6px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Microsoft Security</h1>
+    <nav>
+      <button><a href="index.html">Home</a> </button>
+      <button><a href="about.html">About</a> </button>
+      <button><a href="contact.html">Contact</a> </button>
+      <button><a href="job-application.html">Job Application</a></button>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Job Application Form</h2>
+    <form>
+      <h3>Position Information</h3>
+      <label for="position"><strong>Position applied for:</strong></label><br>
+      <input type="text" id="position" name="position"><br><br>
+
+      <h3>Personal Information</h3>
+      <label for="fullName"><strong>Full name:</strong></label><br>
+      <input type="text" id="fullName" name="fullName"><br><br>
+
+      <label for="email"><strong>Email address:</strong></label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="phone"><strong>Phone number:</strong></label><br>
+      <input type="tel" id="phone" name="phone"><br><br>
+
+      <h3>Education</h3>
+      <label for="educationLevel"><strong>Highest level of education:</strong></label><br>
+      <input type="text" id="educationLevel" name="educationLevel"><br><br>
+
+      <label for="fieldOfStudy"><strong>Field of study:</strong></label><br>
+      <input type="text" id="fieldOfStudy" name="fieldOfStudy"><br><br>
+
+      <h3>Experience</h3>
+      <label for="experienceYears"><strong>Years of experience in IT / cybersecurity:</strong></label><br>
+      <input type="number" id="experienceYears" name="experienceYears" min="0"><br><br>
+
+      <label for="experienceSummary"><strong>Brief summary of relevant experience:</strong></label><br>
+      <textarea id="experienceSummary" name="experienceSummary" rows="4" cols="70"></textarea><br><br>
+
+      <h3>Motivation</h3>
+      <label for="motivation"><strong>Why do you want to work at Microsoft Security?</strong></label><br>
+      <textarea id="motivation" name="motivation" rows="4" cols="70"></textarea><br><br>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </main>
+</body>
+</html>
